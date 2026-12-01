@@ -1,0 +1,350 @@
+// One calendar date per account. Reward definitions are independent of world saves.
+[DEFNAME checkin_rewards]
+checkin.1.count=1
+checkin.1.1.label=金币 300
+checkin.1.1.item=i_gold
+checkin.1.1.amount=300
+checkin.2.count=1
+checkin.2.1.label=绷带 50
+checkin.2.1.item=i_bandage
+checkin.2.1.amount=50
+checkin.3.count=1
+checkin.3.1.label=箭矢 100
+checkin.3.1.item=i_arrow
+checkin.3.1.amount=100
+checkin.4.count=1
+checkin.4.1.label=铁锭 40
+checkin.4.1.item=i_ingot_iron
+checkin.4.1.amount=40
+checkin.5.count=1
+checkin.5.1.label=面包 20
+checkin.5.1.item=i_bread_loaf
+checkin.5.1.amount=20
+checkin.6.count=1
+checkin.6.1.label=金币 700
+checkin.6.1.item=i_gold
+checkin.6.1.amount=700
+checkin.7.count=1
+checkin.7.1.label=治疗药水 5
+checkin.7.1.item=i_potion_Heal
+checkin.7.1.amount=5
+checkin.8.count=1
+checkin.8.1.label=原木 60
+checkin.8.1.item=i_log
+checkin.8.1.amount=60
+checkin.9.count=1
+checkin.9.1.label=空白卷轴 25
+checkin.9.1.item=i_scroll_blank
+checkin.9.1.amount=25
+checkin.10.count=1
+checkin.10.1.label=纪念背包
+checkin.10.1.item=i_checkin_pack
+checkin.10.1.amount=1
+checkin.11.count=1
+checkin.11.1.label=金币 1200
+checkin.11.1.item=i_gold
+checkin.11.1.amount=1200
+checkin.12.count=1
+checkin.12.1.label=空瓶 40
+checkin.12.1.item=i_bottle_empty
+checkin.12.1.amount=40
+checkin.13.count=1
+checkin.13.1.label=皮革 80
+checkin.13.1.item=i_hides_cut
+checkin.13.1.amount=80
+checkin.14.count=1
+checkin.14.1.label=空白卷轴 60
+checkin.14.1.item=i_scroll_blank
+checkin.14.1.amount=60
+checkin.15.count=3
+checkin.15.1.label=铁锭 80
+checkin.15.1.item=i_ingot_iron
+checkin.15.1.amount=80
+checkin.15.2.label=原木 80
+checkin.15.2.item=i_log
+checkin.15.2.amount=80
+checkin.15.3.label=布料 100
+checkin.15.3.item=i_cloth
+checkin.15.3.amount=100
+checkin.16.count=1
+checkin.16.1.label=金币 1800
+checkin.16.1.item=i_gold
+checkin.16.1.amount=1800
+checkin.17.count=1
+checkin.17.1.label=弩矢 200
+checkin.17.1.item=i_xbolt
+checkin.17.1.amount=200
+checkin.18.count=1
+checkin.18.1.label=布料 100
+checkin.18.1.item=i_cloth
+checkin.18.1.amount=100
+checkin.19.count=1
+checkin.19.1.label=皮革 120
+checkin.19.1.item=i_hides_cut
+checkin.19.1.amount=120
+checkin.20.count=3
+checkin.20.1.label=绷带 150
+checkin.20.1.item=i_bandage
+checkin.20.1.amount=150
+checkin.20.2.label=铜锭 80
+checkin.20.2.item=i_ingot_copper
+checkin.20.2.amount=80
+checkin.20.3.label=空白卷轴 100
+checkin.20.3.item=i_scroll_blank
+checkin.20.3.amount=100
+checkin.21.count=1
+checkin.21.1.label=金币 2500
+checkin.21.1.item=i_gold
+checkin.21.1.amount=2500
+checkin.22.count=1
+checkin.22.1.label=强效治疗药水 10
+checkin.22.1.item=i_potion_HealGreat
+checkin.22.1.amount=10
+checkin.23.count=1
+checkin.23.1.label=黑珍珠 100
+checkin.23.1.item=i_reag_black_pearl
+checkin.23.1.amount=100
+checkin.24.count=2
+checkin.24.1.label=铁匠锤
+checkin.24.1.item=i_hammer_smith
+checkin.24.1.amount=1
+checkin.24.2.label=木工锯
+checkin.24.2.item=i_saw
+checkin.24.2.amount=1
+checkin.25.count=3
+checkin.25.1.label=披风
+checkin.25.1.item=i_cape
+checkin.25.1.amount=1
+checkin.25.2.label=长袍
+checkin.25.2.item=i_robe
+checkin.25.2.amount=1
+checkin.25.3.label=围裙
+checkin.25.3.item=i_apron_full
+checkin.25.3.amount=1
+checkin.26.count=1
+checkin.26.1.label=金币 3500
+checkin.26.1.item=i_gold
+checkin.26.1.amount=3500
+checkin.27.count=2
+checkin.27.1.label=铜锭 120
+checkin.27.1.item=i_ingot_copper
+checkin.27.1.amount=120
+checkin.27.2.label=原木 150
+checkin.27.2.item=i_log
+checkin.27.2.amount=150
+checkin.28.count=1
+checkin.28.1.label=远行者披风
+checkin.28.1.item=i_checkin_traveler_cape
+checkin.28.1.amount=1
+checkin.29.count=1
+checkin.29.1.label=绷带 300
+checkin.29.1.item=i_bandage
+checkin.29.1.amount=300
+checkin.30.count=3
+checkin.30.1.label=纪念披风
+checkin.30.1.item=i_checkin_cape
+checkin.30.1.amount=1
+checkin.30.2.label=纪念铁匠锤
+checkin.30.2.item=i_checkin_hammer
+checkin.30.2.amount=1
+checkin.30.3.label=纪念盾牌
+checkin.30.3.item=i_checkin_shield
+checkin.30.3.amount=1
+
+[ITEMDEF i_checkin_pack]
+ID=i_backpack
+NAME=签到纪念背包
+ON=@Create
+COLOR=0481
+
+[ITEMDEF i_checkin_traveler_cape]
+ID=i_cape
+NAME=远行者披风
+ON=@Create
+COLOR=0590
+
+[ITEMDEF i_checkin_cape]
+ID=i_cape
+NAME=三十日纪念披风
+ON=@Create
+COLOR=0482
+
+[ITEMDEF i_checkin_hammer]
+ID=i_hammer_smith
+NAME=三十日纪念铁匠锤
+ON=@Create
+COLOR=0482
+
+[ITEMDEF i_checkin_shield]
+ID=i_shield_heater
+NAME=三十日纪念盾牌
+ON=@Create
+COLOR=0482
+[ITEMDEF i_checkin_pillar]
+ID=i_column_totem
+NAME=每日签到柱
+TYPE=t_normal
+ON=@Create
+ATTR=attr_move_never
+ON=@DClick
+IF (<SRC.DISTANCE> > 2) || !(<SRC.CANSEELOS <UID>>)
+    SRC.SYSMESSAGE 请走到签到柱旁边。
+    RETURN 1
+ENDIF
+SRC.SDIALOG d_checkin_calendar
+RETURN 1
+
+[FUNCTION f_checkin_today]
+// RTICKS is Unix time; Shanghai's date changes at 16:00 UTC.
+RETURN <EVAL (<SERV.RTICKS> + 28800) / 86400>
+
+[FUNCTION f_checkin_login]
+IF !(<ISPLAYER>) || !(<ISONLINE>)
+    RETURN
+ENDIF
+LOCAL.Today=<f_checkin_today>
+IF (<ACCOUNT.TAG0.CheckinLast> >= <LOCAL.Today>) || (<ACCOUNT.TAG0.CheckinPrompt> == <LOCAL.Today>)
+    RETURN
+ENDIF
+ACCOUNT.TAG.CheckinPrompt=<LOCAL.Today>
+IF (<ACCOUNT.TAG0.CheckinQuiet>)
+    SYSMESSAGE 今天可以签到，从帮助菜单打开。
+ELSE
+    TRYSRC <UID> SDIALOG d_checkin_calendar
+ENDIF
+
+[DIALOG d_checkin_calendar]
+35,45
+resizepic 0 0 9200 558 370
+dtext 22 14 1152 每日签到
+LOCAL.Today=<f_checkin_today>
+LOCAL.Total=<ACCOUNT.TAG0.CheckinTotal>
+LOCAL.Done=<EVAL <LOCAL.Total> % 30>
+IF (<LOCAL.Total> > 0) && !(<LOCAL.Done>) && (<ACCOUNT.TAG0.CheckinLast> >= <LOCAL.Today>)
+    LOCAL.Done=30
+ENDIF
+LOCAL.Streak=<ACCOUNT.TAG0.CheckinStreak>
+IF (<ACCOUNT.TAG0.CheckinLast> < (<LOCAL.Today> - 1))
+    LOCAL.Streak=0
+ENDIF
+dtext 22 44 0 累计 <dLOCAL.Total> 天　连续 <dLOCAL.Streak> 天
+dtext 22 69 0 北京时间零点更新。漏签保留累计进度，点日期查看奖励。
+FOR 1 30
+    LOCAL.X=<EVAL 20 + (((<LOCAL._FOR> - 1) % 6) * 88)>
+    LOCAL.Y=<EVAL 105 + (((<LOCAL._FOR> - 1) / 6) * 36)>
+    LOCAL.Hue=0
+    IF (<LOCAL._FOR> <= <LOCAL.Done>)
+        LOCAL.Hue=946
+    ELIF (<LOCAL._FOR> == (<LOCAL.Done> + 1)) && (<ACCOUNT.TAG0.CheckinLast> < <LOCAL.Today>)
+        LOCAL.Hue=68
+    ENDIF
+    button <dLOCAL.X> <dLOCAL.Y> 4005 4007 1 0 <dLOCAL._FOR>
+    dtext <EVAL <LOCAL.X> + 33> <dLOCAL.Y> <dLOCAL.Hue> <dLOCAL._FOR>日
+ENDFOR
+dtext 22 288 0 连续每满 7 天加送 700 金币，第 30 天获纪念称号。
+button 22 326 4005 4007 1 0 31
+IF (<ACCOUNT.TAG0.CheckinQuiet>)
+    dtext 57 326 0 登录仅提醒
+ELSE
+    dtext 57 326 0 登录弹面板
+ENDIF
+IF (<ACCOUNT.TAG0.CheckinVeteran>)
+    dtext 218 326 68 称号：守约者
+ENDIF
+button 450 326 4005 4007 1 0 0
+dtext 486 326 0 关闭
+
+[DIALOG d_checkin_calendar BUTTON]
+ON=1 30
+SRC.DIALOG d_checkin_reward 0 <ARGN1>
+ON=31
+SRC.ACCOUNT.TAG0.CheckinQuiet=<EVAL !(<SRC.ACCOUNT.TAG0.CheckinQuiet>)>
+SRC.DIALOG d_checkin_calendar
+
+[DIALOG d_checkin_reward]
+55,65
+LOCAL.Day=<EVAL <ARGS>>
+resizepic 0 0 9200 410 255
+dtext 22 18 1152 第 <dLOCAL.Day> 天的签到奖励
+LOCAL.Eligible=0
+IF (<ACCOUNT.TAG0.CheckinLast> < <f_checkin_today>) && (<LOCAL.Day> == ((<ACCOUNT.TAG0.CheckinTotal> % 30) + 1))
+    LOCAL.Eligible=1
+    dtext 22 55 68 今天可领，点击一项放入背包。
+ELSE
+    dtext 22 55 0 奖励预览
+ENDIF
+FOR 1 <DEF.checkin.<dLOCAL.Day>.count>
+    LOCAL.Y=<EVAL 67 + (<LOCAL._FOR> * 32)>
+    IF (<LOCAL.Eligible>)
+        button 22 <dLOCAL.Y> 4005 4007 1 0 <EVAL (<LOCAL.Day> * 10) + <LOCAL._FOR>>
+    ENDIF
+    dtext 60 <dLOCAL.Y> 0 <DEF.checkin.<dLOCAL.Day>.<dLOCAL._FOR>.label>
+ENDFOR
+button 22 208 4005 4007 1 0 1
+dtext 60 208 0 返回日历
+
+[DIALOG d_checkin_reward BUTTON]
+ON=1
+SRC.DIALOG d_checkin_calendar
+ON=11 303
+SRC.f_checkin_claim <EVAL <ARGN1> / 10>,<EVAL <ARGN1> % 10>
+SRC.DIALOG d_checkin_calendar
+
+[FUNCTION f_checkin_claim]
+LOCAL.Day=<ARGV[0]>
+LOCAL.Choice=<ARGV[1]>
+LOCAL.Today=<f_checkin_today>
+IF (<ACCOUNT.TAG0.CheckinLast> >= <LOCAL.Today>) || (<LOCAL.Day> != ((<ACCOUNT.TAG0.CheckinTotal> % 30) + 1))
+    RETURN 0
+ENDIF
+IF (<LOCAL.Choice> < 1) || (<LOCAL.Choice> > <DEF.checkin.<dLOCAL.Day>.count>)
+    RETURN 0
+ENDIF
+LOCAL.Streak=1
+IF (<ACCOUNT.TAG0.CheckinLast> == (<LOCAL.Today> - 1))
+    LOCAL.Streak=<EVAL <ACCOUNT.TAG0.CheckinStreak> + 1>
+ENDIF
+LOCAL.Item=<DEF.checkin.<dLOCAL.Day>.<dLOCAL.Choice>.item>
+LOCAL.Amount=<DEF.checkin.<dLOCAL.Day>.<dLOCAL.Choice>.amount>
+// Stage everything in a single bag. BOUNCE can leave it on the ground when the pack is full.
+SERV.NEWITEM i_bag
+REF1=<NEW>
+IF !(<REF1>)
+    RETURN 0
+ENDIF
+REF1.NAME=签到礼包
+LOCAL.Copies=1
+IF (STRMATCH(i_potion_*,<LOCAL.Item>))
+    LOCAL.Copies=<LOCAL.Amount>
+    LOCAL.Amount=1
+ENDIF
+FOR 1 <LOCAL.Copies>
+    SERV.NEWITEM <LOCAL.Item>,<LOCAL.Amount>,<REF1>
+    IF !(<NEW>) || (<NEW.CONT> != <REF1>)
+        REF1.REMOVE
+        RETURN 0
+    ENDIF
+ENDFOR
+IF !(<EVAL <LOCAL.Streak> % 7>)
+    SERV.NEWITEM i_gold,700,<REF1>
+    IF !(<NEW>) || (<NEW.CONT> != <REF1>)
+        REF1.REMOVE
+        RETURN 0
+    ENDIF
+ENDIF
+BOUNCE <REF1>
+IF !(<REF1.CONT>) || (<REF1.CONT> != <FINDLAYER.layer_pack.UID>)
+    REF1.REMOVE
+    SYSMESSAGE 背包空间或负重不足，整理后可重新领取。
+    RETURN 0
+ENDIF
+ACCOUNT.TAG.CheckinTotal=<EVAL <ACCOUNT.TAG0.CheckinTotal> + 1>
+ACCOUNT.TAG.CheckinStreak=<LOCAL.Streak>
+ACCOUNT.TAG.CheckinLast=<LOCAL.Today>
+IF (<LOCAL.Streak> == 30)
+    ACCOUNT.TAG.CheckinVeteran=1
+ENDIF
+SYSMESSAGE 签到成功，礼包已放入背包。
+RETURN 1
+
+[EOF]

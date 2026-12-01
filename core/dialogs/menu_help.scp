@@ -97,16 +97,18 @@ ON=@Timer
 resizepic 0 0 9200 400 350
 dtext 130 20 2100 主帮助菜单
 dtext 50 60 0 请选择你需要的帮助类型：
-button 50 100 4005 4007 1 0 1
-dtext 85 102 0 呼叫GM
-button 50 130 4005 4007 1 0 2
-dtext 85 132 0 网站链接
-button 50 160 4005 4007 1 0 3
-dtext 85 162 0 客户端信息
-button 50 190 4005 4007 1 0 4
-dtext 85 192 0 服务器状态
-button 50 220 4005 4007 1 0 5
-dtext 85 222 0 前往帮助室
+button 50 100 4005 4007 1 0 6
+dtext 85 102 0 每日签到
+button 50 130 4005 4007 1 0 1
+dtext 85 132 0 呼叫GM
+button 50 160 4005 4007 1 0 2
+dtext 85 162 0 网站链接
+button 50 190 4005 4007 1 0 3
+dtext 85 192 0 客户端信息
+button 50 220 4005 4007 1 0 4
+dtext 85 222 0 服务器状态
+button 50 250 4005 4007 1 0 5
+dtext 85 252 0 前往帮助室
 button 50 280 4005 4007 1 0 0
 dtext 85 282 0 关闭
 
@@ -134,6 +136,9 @@ SERV.INFORMATION
 
 ON=5
 DIALOG d_help_teleport
+
+ON=6
+SRC.SDIALOG d_checkin_calendar
 
 [DIALOG d_help_gmpage]
 50, 50

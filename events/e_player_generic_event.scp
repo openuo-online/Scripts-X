@@ -8,6 +8,7 @@ VERSION=X1
 [events e_player_generic_event]
 
 ON=@Login
+    TIMERF 2,f_checkin_login
     // If enabled in configuration, chatname will be changed to character name on login.
     if (<def.config.chatname_char> == 1)
         account.chatname = <src.name>
