@@ -213,46 +213,75 @@ ELSE
     TRYSRC <UID> SDIALOG d_checkin_calendar
 ENDIF
 
+[FUNCTION f_checkin_reward_art]
+LOCAL.Graphic=<SERV.ITEMDEF.<ARGS>.ID>
+// Gold has separate art for a single coin and a pile. All gold rewards are piles.
+IF (<LOCAL.Graphic> == <SERV.ITEMDEF.i_gold.ID>)
+    RETURN <EVAL <LOCAL.Graphic> + 2>
+ENDIF
+RETURN <dLOCAL.Graphic>
+
 [DIALOG d_checkin_calendar]
-35,45
-resizepic 0 0 9200 558 370
-dtext 22 14 1152 每日签到
+20,32
 LOCAL.Today=<f_checkin_today>
 LOCAL.Total=<ACCOUNT.TAG0.CheckinTotal>
 LOCAL.Done=<EVAL <LOCAL.Total> % 30>
-IF (<LOCAL.Total> > 0) && !(<LOCAL.Done>) && (<ACCOUNT.TAG0.CheckinLast> >= <LOCAL.Today>)
+LOCAL.ClaimedToday=0
+IF (<ACCOUNT.TAG0.CheckinLast> >= <LOCAL.Today>)
+    LOCAL.ClaimedToday=1
+ENDIF
+IF (<LOCAL.Total> > 0) && !(<LOCAL.Done>) && (<LOCAL.ClaimedToday>)
     LOCAL.Done=30
 ENDIF
 LOCAL.Streak=<ACCOUNT.TAG0.CheckinStreak>
 IF (<ACCOUNT.TAG0.CheckinLast> < (<LOCAL.Today> - 1))
     LOCAL.Streak=0
 ENDIF
-dtext 22 44 0 累计 <dLOCAL.Total> 天　连续 <dLOCAL.Streak> 天
-dtext 22 69 0 北京时间零点更新。漏签保留累计进度，点日期查看奖励。
-FOR 1 30
-    LOCAL.X=<EVAL 20 + (((<LOCAL._FOR> - 1) % 6) * 88)>
-    LOCAL.Y=<EVAL 105 + (((<LOCAL._FOR> - 1) / 6) * 36)>
-    LOCAL.Hue=0
-    IF (<LOCAL._FOR> <= <LOCAL.Done>)
-        LOCAL.Hue=946
-    ELIF (<LOCAL._FOR> == (<LOCAL.Done> + 1)) && (<ACCOUNT.TAG0.CheckinLast> < <LOCAL.Today>)
-        LOCAL.Hue=68
-    ENDIF
-    button <dLOCAL.X> <dLOCAL.Y> 4005 4007 1 0 <dLOCAL._FOR>
-    dtext <EVAL <LOCAL.X> + 33> <dLOCAL.Y> <dLOCAL.Hue> <dLOCAL._FOR>日
-ENDFOR
-dtext 22 288 0 连续每满 7 天加送 700 金币，第 30 天获纪念称号。
-button 22 326 4005 4007 1 0 31
-IF (<ACCOUNT.TAG0.CheckinQuiet>)
-    dtext 57 326 0 登录仅提醒
+resizepic 0 0 5054 570 444
+gumppictiled 9 9 552 54 2624
+tilepic 17 18 <EVAL <SERV.ITEMDEF.i_backpack.ID>>
+dtext 69 12 1152 每日签到
+IF (<LOCAL.ClaimedToday>)
+    dtext 69 36 1152 今日已签到
 ELSE
-    dtext 57 326 0 登录弹面板
+    dtext 69 36 69 今日可领 ・ 第 <EVAL <LOCAL.Done> + 1> 天
+ENDIF
+dtext 270 12 1152 累计 <dLOCAL.Total> 天　 连续 <dLOCAL.Streak> 天
+dtext 270 36 2213 本轮进度　<dLOCAL.Done> / 30
+gumppictiled 9 65 552 318 2624
+FOR 1 30
+    LOCAL.X=<EVAL 20 + (((<LOCAL._FOR> - 1) % 6) * 90)>
+    LOCAL.Y=<EVAL 70 + (((<LOCAL._FOR> - 1) / 6) * 62)>
+    LOCAL.Item=<DEF.checkin.<dLOCAL._FOR>.1.item>
+    LOCAL.Graphic=<f_checkin_reward_art <LOCAL.Item>>
+    LOCAL.Options=<DEF.checkin.<dLOCAL._FOR>.count>
+    LOCAL.Amount=<DEF.checkin.<dLOCAL._FOR>.1.amount>
+    buttontileart <dLOCAL.X> <dLOCAL.Y> 2328 2329 1 0 <dLOCAL._FOR> <dLOCAL.Graphic> 0 0 8
+    dtext <EVAL <LOCAL.X> + 43> <EVAL <LOCAL.Y> + 2> 1152 <dLOCAL._FOR>日
+    IF (<LOCAL._FOR> <= <LOCAL.Done>)
+        dtext <EVAL <LOCAL.X> + 43> <EVAL <LOCAL.Y> + 21> 1152 已领
+    ELIF (<LOCAL._FOR> == (<LOCAL.Done> + 1)) && !(<LOCAL.ClaimedToday>)
+        dtext <EVAL <LOCAL.X> + 43> <EVAL <LOCAL.Y> + 21> 69 可领
+    ENDIF
+    IF (<LOCAL.Options> > 1)
+        dtext <EVAL <LOCAL.X> + 37> <EVAL <LOCAL.Y> + 39> 2213 <dLOCAL.Options>选1
+    ELSE
+        dtext <EVAL <LOCAL.X> + 37> <EVAL <LOCAL.Y> + 39> 1152 ×<dLOCAL.Amount>
+    ENDIF
+ENDFOR
+dtext 19 383 1152 漏签保留累计　・　连续每满 7 天加 700 金币　・　连续 30 天获「守约者」
+button 18 412 4005 4007 1 0 31
+IF (<ACCOUNT.TAG0.CheckinQuiet>)
+    dtext 49 412 1152 登录仅提醒
+ELSE
+    dtext 49 412 1152 登录弹面板
 ENDIF
 IF (<ACCOUNT.TAG0.CheckinVeteran>)
-    dtext 218 326 68 称号：守约者
+    dtext 174 412 2213 守约者
 ENDIF
-button 450 326 4005 4007 1 0 0
-dtext 486 326 0 关闭
+dtext 261 412 1152 北京时间零点更新
+button 482 412 4005 4007 1 0 0
+dtext 513 412 1152 关闭
 
 [DIALOG d_checkin_calendar BUTTON]
 ON=1 30
@@ -262,26 +291,38 @@ SRC.ACCOUNT.TAG0.CheckinQuiet=<EVAL !(<SRC.ACCOUNT.TAG0.CheckinQuiet>)>
 SRC.DIALOG d_checkin_calendar
 
 [DIALOG d_checkin_reward]
-55,65
+70,60
 LOCAL.Day=<EVAL <ARGS>>
-resizepic 0 0 9200 410 255
-dtext 22 18 1152 第 <dLOCAL.Day> 天的签到奖励
+LOCAL.Options=<DEF.checkin.<dLOCAL.Day>.count>
+LOCAL.Footer=<EVAL 116 + (<LOCAL.Options> * 54)>
+resizepic 0 0 5054 402 <EVAL <LOCAL.Footer> + 61>
+gumppictiled 9 9 384 48 2624
+dtext 25 20 2213 第 <dLOCAL.Day> 天的签到奖励
 LOCAL.Eligible=0
 IF (<ACCOUNT.TAG0.CheckinLast> < <f_checkin_today>) && (<LOCAL.Day> == ((<ACCOUNT.TAG0.CheckinTotal> % 30) + 1))
     LOCAL.Eligible=1
-    dtext 22 55 68 今天可领，点击一项放入背包。
+    dtext 295 20 68 今天可领
 ELSE
-    dtext 22 55 0 奖励预览
+    dtext 295 20 1152 奖励预览
 ENDIF
-FOR 1 <DEF.checkin.<dLOCAL.Day>.count>
-    LOCAL.Y=<EVAL 67 + (<LOCAL._FOR> * 32)>
+resizepic 9 58 2520 384 <EVAL (<LOCAL.Options> * 54) + 55>
+FOR 1 <LOCAL.Options>
+    LOCAL.Y=<EVAL 90 + ((<LOCAL._FOR> - 1) * 54)>
+    LOCAL.Item=<DEF.checkin.<dLOCAL.Day>.<dLOCAL._FOR>.item>
+    tilepic 32 <dLOCAL.Y> <f_checkin_reward_art <LOCAL.Item>>
+    dtext 102 <EVAL <LOCAL.Y> + 7> 0 <DEF.checkin.<dLOCAL.Day>.<dLOCAL._FOR>.label>
     IF (<LOCAL.Eligible>)
-        button 22 <dLOCAL.Y> 4005 4007 1 0 <EVAL (<LOCAL.Day> * 10) + <LOCAL._FOR>>
+        button 283 <EVAL <LOCAL.Y> + 7> 4005 4007 1 0 <EVAL (<LOCAL.Day> * 10) + <LOCAL._FOR>>
+        dtext 314 <EVAL <LOCAL.Y> + 7> 0 领取
     ENDIF
-    dtext 60 <dLOCAL.Y> 0 <DEF.checkin.<dLOCAL.Day>.<dLOCAL._FOR>.label>
 ENDFOR
-button 22 208 4005 4007 1 0 1
-dtext 60 208 0 返回日历
+IF (<LOCAL.Options> > 1)
+    dtext 22 <dLOCAL.Footer> 1152 任选一项，奖励直接放入背包。
+ELSE
+    dtext 22 <dLOCAL.Footer> 1152 奖励直接放入背包。
+ENDIF
+button 22 <EVAL <LOCAL.Footer> + 27> 4005 4007 1 0 1
+dtext 55 <EVAL <LOCAL.Footer> + 27> 1152 返回日历
 
 [DIALOG d_checkin_reward BUTTON]
 ON=1
@@ -306,13 +347,13 @@ IF (<ACCOUNT.TAG0.CheckinLast> == (<LOCAL.Today> - 1))
 ENDIF
 LOCAL.Item=<DEF.checkin.<dLOCAL.Day>.<dLOCAL.Choice>.item>
 LOCAL.Amount=<DEF.checkin.<dLOCAL.Day>.<dLOCAL.Choice>.amount>
-// Stage everything in a single bag. BOUNCE can leave it on the ground when the pack is full.
+// Assemble the whole grant off-world before touching player inventory.
 SERV.NEWITEM i_bag
 REF1=<NEW>
 IF !(<REF1>)
     RETURN 0
 ENDIF
-REF1.NAME=签到礼包
+REF1.BASEWEIGHT=0
 LOCAL.Copies=1
 IF (STRMATCH(i_potion_*,<LOCAL.Item>))
     LOCAL.Copies=<LOCAL.Amount>
@@ -332,19 +373,40 @@ IF !(<EVAL <LOCAL.Streak> % 7>)
         RETURN 0
     ENDIF
 ENDIF
-BOUNCE <REF1>
-IF !(<REF1.CONT>) || (<REF1.CONT> != <FINDLAYER.layer_pack.UID>)
+REF2=<FINDLAYER.layer_pack.UID>
+IF !(<REF2>)
+    REF1.REMOVE
+    SYSMESSAGE 请先准备好背包，再领取签到奖励。
+    RETURN 0
+ENDIF
+LOCAL.Slots=<REF2.TAG0.OVERRIDE.MAXITEMS>
+IF !(<LOCAL.Slots>)
+    LOCAL.Slots=<SERV.ContainerMaxItems>
+ENDIF
+// The engine exposes weights in tenths of a stone, but BackpackOverload in stones.
+LOCAL.PackLimit=<REF2.ModMaxWeight>
+IF (<SERV.BackpackOverload> >= 0)
+    LOCAL.PackLimit += <EVAL <MAXWEIGHT> + (<SERV.BackpackOverload> * 10)>
+ENDIF
+LOCAL.PackLoad=<EVAL <REF2.WEIGHT> - <REF2.BASEWEIGHT> + <REF1.WEIGHT>>
+IF ((<REF2.COUNT> + <REF1.COUNT>) > <LOCAL.Slots>) || ((<WEIGHT> + <REF1.WEIGHT>) > <MAXWEIGHT>) || ((<LOCAL.PackLimit> > 0) && (<LOCAL.PackLoad> > <LOCAL.PackLimit>))
     REF1.REMOVE
     SYSMESSAGE 背包空间或负重不足，整理后可重新领取。
     RETURN 0
 ENDIF
+// Both containers are valid throughout this synchronous transfer. CONT uses native stacking.
+LOCAL.Items=<REF1.COUNT>
+FOR 1 <LOCAL.Items>
+    REF1.FINDCONT.0.CONT=<REF2>
+ENDFOR
+REF1.REMOVE
 ACCOUNT.TAG.CheckinTotal=<EVAL <ACCOUNT.TAG0.CheckinTotal> + 1>
 ACCOUNT.TAG.CheckinStreak=<LOCAL.Streak>
 ACCOUNT.TAG.CheckinLast=<LOCAL.Today>
 IF (<LOCAL.Streak> == 30)
     ACCOUNT.TAG.CheckinVeteran=1
 ENDIF
-SYSMESSAGE 签到成功，礼包已放入背包。
+SYSMESSAGE 签到成功，奖励已放入背包。
 RETURN 1
 
 [EOF]
