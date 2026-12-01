@@ -35,10 +35,13 @@ ON=@ExpLevelChange
 SYSMESSAGEUA 88,,,,Your Level 等级 changed to <EVAL <LEVEL> + <ARGN1>>.
 
 ON=@Hit
-LOCAL.ITEMDAMAGECHANCE=3    //多少概率掉武器耐久
+LOCAL.ItemDamageChance=1    // 武器有效命中时的磨损概率（%）
 
 ON=@GetHit
-LOCAL.ITEMDAMAGECHANCE=3    //多少概率掉盔甲、盾耐久
+LOCAL.ItemDamageChance=1    // 受击时选中护甲部位的磨损概率（%）
+
+ON=@HitParry
+LOCAL.ItemParryDamageChance=1    // 成功格挡时盾牌的磨损概率（%）
 
 ON=@HitTry
 ACTDIFF=1000    //100% hit chance, for test
