@@ -269,7 +269,11 @@ FOR 1 30
         dtext <EVAL <LOCAL.X> + 37> <EVAL <LOCAL.Y> + 39> 1152 ×<dLOCAL.Amount>
     ENDIF
 ENDFOR
-dtext 19 383 1152 漏签保留累计　・　连续每满 7 天加 700 金币　・　连续 30 天获「守约者」
+IF (STRMATCH(pack_full,<ARGS>))
+    dtext 19 383 2213 背包空间或负重不足，整理后可重新领取。
+ELSE
+    dtext 19 383 1152 漏签保留累计　・　连续每满 7 天加 700 金币　・　连续 30 天获「守约者」
+ENDIF
 button 18 412 4005 4007 1 0 31
 IF (<ACCOUNT.TAG0.CheckinQuiet>)
     dtext 49 412 1152 登录仅提醒
@@ -313,7 +317,8 @@ FOR 1 <LOCAL.Options>
     dtext 102 <EVAL <LOCAL.Y> + 7> 0 <DEF.checkin.<dLOCAL.Day>.<dLOCAL._FOR>.label>
     IF (<LOCAL.Eligible>)
         button 283 <EVAL <LOCAL.Y> + 7> 4005 4007 1 0 <EVAL (<LOCAL.Day> * 10) + <LOCAL._FOR>>
-        dtext 314 <EVAL <LOCAL.Y> + 7> 0 领取
+        button 313 <EVAL <LOCAL.Y> + 6> 2443 2444 1 0 <EVAL (<LOCAL.Day> * 10) + <LOCAL._FOR>>
+        dtext 328 <EVAL <LOCAL.Y> + 7> 1152 领取
     ENDIF
 ENDFOR
 IF (<LOCAL.Options> > 1)
@@ -328,8 +333,11 @@ dtext 55 <EVAL <LOCAL.Footer> + 27> 1152 返回日历
 ON=1
 SRC.DIALOG d_checkin_calendar
 ON=11 303
-SRC.f_checkin_claim <EVAL <ARGN1> / 10>,<EVAL <ARGN1> % 10>
-SRC.DIALOG d_checkin_calendar
+IF (<SRC.f_checkin_claim <EVAL <ARGN1> / 10>,<EVAL <ARGN1> % 10>> == 2)
+    SRC.DIALOG d_checkin_calendar 0 pack_full
+ELSE
+    SRC.DIALOG d_checkin_calendar
+ENDIF
 
 [FUNCTION f_checkin_claim]
 LOCAL.Day=<ARGV[0]>
@@ -392,7 +400,7 @@ LOCAL.PackLoad=<EVAL <REF2.WEIGHT> - <REF2.BASEWEIGHT> + <REF1.WEIGHT>>
 IF ((<REF2.COUNT> + <REF1.COUNT>) > <LOCAL.Slots>) || ((<WEIGHT> + <REF1.WEIGHT>) > <MAXWEIGHT>) || ((<LOCAL.PackLimit> > 0) && (<LOCAL.PackLoad> > <LOCAL.PackLimit>))
     REF1.REMOVE
     SYSMESSAGE 背包空间或负重不足，整理后可重新领取。
-    RETURN 0
+    RETURN 2
 ENDIF
 // Both containers are valid throughout this synchronous transfer. CONT uses native stacking.
 LOCAL.Items=<REF1.COUNT>
