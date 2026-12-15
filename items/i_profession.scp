@@ -13,7 +13,6 @@ CATEGORY=Items by Professions
 SUBSECTION=Beekeeper
 DESCRIPTION=Beehive
 
-
 [ITEMDEF 0b41]
 DEFNAME=i_trough_water
 TYPE=t_water_wash
@@ -803,8 +802,8 @@ SUBSECTION=Archer/Bowyer
 DESCRIPTION=Arrow Junk Shafts
 DUPELIST=01025
 ON=@DClick
-	SRC.SKILLMENU=sm_bolts
-	RETURN 1
+    SRC.SKILLMENU=sm_bolts
+    RETURN 1
 
 [ITEMDEF 01025]
 //arrow shafts
@@ -984,8 +983,6 @@ SUBSECTION=Carpenter
 DESCRIPTION=Wood Curls
 ON=@Create
    ATTR=08012
-
-
 
 [ITEMDEF 0104b]
 DEFNAME=i_clock
@@ -3274,21 +3271,21 @@ CATEGORY=Items by Professions
 SUBSECTION=Glassblower
 DESCRIPTION=Glassblowing Tool (Off)
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_glassblowing_tool)
          DISPID=0a531
          SOUND=02b
          MESSAGE @,,2 1157073 // *You ignite the fire*
-      ELIF (<DISPID> == 0a534)
+      elseif (<DISPID> == 0a534)
          DISPID=0a535
          SOUND=02B
          MESSAGE @,,2 1157073 // *You ignite the fire*
-      ELIF (<DISPID> == 0a531)
+      elseif (<DISPID> == 0a531)
          DISPID=0a530
          MESSAGE @,,2 1157072 // *You douse the fire*
-      ELIF (<DISPID> == 0a535)
+      elseif (<DISPID> == 0a535)
          DISPID=0a534
          MESSAGE @,,2 1157072 // *You douse the fire*
       ENDIF
@@ -3332,21 +3329,21 @@ CATEGORY=Items by Professions
 SUBSECTION=Masonry
 DESCRIPTION=Masonry Tool (Off)
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
-   IF (<ARGN>==101)
-      IF (<DISPID>==i_masonry_tool)
+   IF (<ARGN> == 101)
+      IF (<DISPID> == i_masonry_tool)
          DISPID=0a541
          // SOUND=
          MESSAGE @,,2 1157075 // *You switch on the apparatus*
-      ELIF (<DISPID>==0a540)
+      elseif (<DISPID> == 0a540)
          DISPID=0a539
          // SOUND=
          MESSAGE @,,2 1157075 // *You switch on the apparatus*
-      ELIF (<DISPID>==0a541)
+      elseif (<DISPID> == 0a541)
          DISPID=0a538
          MESSAGE @,,2 1157074 // *You switch off the apparatus*
-      ELIF (<DISPID>==0a539)
+      elseif (<DISPID> == 0a539)
          DISPID=0a540
          MESSAGE @,,2 1157074 // *You switch off the apparatus*
       ENDIF
@@ -3474,24 +3471,24 @@ VALUE=225
 WEIGHT=53.0
 DUPELIST=0ac69
 CATEGORY=Items by Professions
-SUBSECTION=Miscellaneous 
+SUBSECTION=Miscellaneous
 DESCRIPTION=Salvage Station (Off)
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
-   IF (<ARGN>==101)
-      IF (<DISPID>==i_salvage_station)
+   IF (<ARGN> == 101)
+      IF (<DISPID> == i_salvage_station)
          DISPID=0ac49
          // SOUND=
          MESSAGE @,,2 1157075 // *You switch on the apparatus*
-      ELIF (<DISPID>==0ac69)
+      elseif (<DISPID> == 0ac69)
          DISPID=0ac5a
          // SOUND=
          MESSAGE @,,2 1157075 // *You switch on the apparatus*
-      ELIF (<DISPID>==0ac49)
+      elseif (<DISPID> == 0ac49)
          DISPID=0ac58
          MESSAGE @,,2 1157074 // *You switch off the apparatus*
-      ELIF (<DISPID>==0ac5a)
+      elseif (<DISPID> == 0ac5a)
          DISPID=0ac69
          MESSAGE @,,2 1157074 // *You switch off the apparatus*
       ENDIF

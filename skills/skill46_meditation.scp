@@ -47,7 +47,7 @@ if (<Meditation> >= 1000)	// GM medit gets a +10% bonus
 	local.baseBonus += <muldiv <dlocal.baseBonus>,10,100>
 endif
 tag.MeditBonus=<eval 2 + <local.baseBonus> / 40>	// This is the value applied to RegenMana
-if (<action>==Meditation)	// If we are meditating the bonus gets doubled.
+if (<action> == Meditation)    // If we are meditating the bonus gets doubled.
 	tag.MeditBonus *=2
 endif
 RegenMana += <tag.MeditBonus>

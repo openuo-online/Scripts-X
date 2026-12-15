@@ -7,122 +7,122 @@ VERSION=X1
 // Purpose: Britannia x Script
 // Notes:  This is used for general information pertaining to all Britannian x's
 // Current Keyword List:
-//	museum, thiev*guild, town hall, city hall, alchemist, mage, tailor, provisioner, supplies,
-//	bank, sorcer*guild, magic*guild, magic*hall, jewel, paint, art, beekeep, mine*guild,
-//	Bard*guild, bakery, butcher, meat, produce, farm, fish, armour, armor, bowyer, tinker,
-//	wood, sea*guild, shipwright, ship wright, mapmaker, cartographer,  map, reagent, healer,
-//	blacksmith, smith, tailor, warrior*guild, fight*guild, tavern, inn, customs, tanner,
-//	cemetery, mortu, grave, crypt, bury*dead, britain, capital, trinsic, okllo, ocllo, jhelom,
-//	nujelm, nujel'm, moonglow, cove, skara brae, minoc, vesper, buccaneer's den, buccaneers den,
-//	buccaneers' den, magincia, yew, wind, serpent's hold, serpents hold, serpents' hold,
-//	lord british, ruler,  king, virtue, avatar, shrine
+//    museum, thiev*guild, town hall, city hall, alchemist, mage, tailor, provisioner, supplies,
+//    bank, sorcer*guild, magic*guild, magic*hall, jewel, paint, art, beekeep, mine*guild,
+//    Bard*guild, bakery, butcher, meat, produce, farm, fish, armour, armor, bowyer, tinker,
+//    wood, sea*guild, shipwright, ship wright, mapmaker, cartographer,  map, reagent, healer,
+//    blacksmith, smith, tailor, warrior*guild, fight*guild, tavern, inn, customs, tanner,
+//    cemetery, mortu, grave, crypt, bury*dead, britain, capital, trinsic, okllo, ocllo, jhelom,
+//    nujelm, nujel'm, moonglow, cove, skara brae, minoc, vesper, buccaneer's den, buccaneers den,
+//    buccaneers' den, magincia, yew, wind, serpent's hold, serpents hold, serpents' hold,
+//    lord british, ruler,  king, virtue, avatar, shrine
 //
 [SPEECH town_Vesper]
 
 ON=*museum*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY On a lazy afternoon I like to wander around in Vesper's museum. It is the large building east of the tanner.
-			SAY The museum is a bit south of the customs house, and holds exquisite pieces of art and weaponry.
-			SAY South of the tavern is the city's museum. 'Tis an educational experience for the children, I think.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY I think its that big building east of the tanner's.
-			SAY The museum? 'Tis way far south.
-			SAY I been to the museum once. Walked all that way to the southeast, and saw nothing but weapons that don't help nobody, and pictures of dead folk.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY On a lazy afternoon I like to wander around in Vesper's museum. It is the large building east of the tanner.
+            SAY The museum is a bit south of the customs house, and holds exquisite pieces of art and weaponry.
+            SAY South of the tavern is the city's museum. 'Tis an educational experience for the children, I think.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY I think its that big building east of the tanner's.
+            SAY The museum? 'Tis way far south.
+            SAY I been to the museum once. Walked all that way to the southeast, and saw nothing but weapons that don't help nobody, and pictures of dead folk.
+        ENDDO
+    ENDIF
 ON=*thiev*guild*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY I'd hope we have no guild of thieves here!
-			SAY If I knew there was a thieves guild, I'd tell the guards first!
-			SAY I've heard rumors that thieves meet in the tanner's basement.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY My cousin says that thieves meet in a basement somewhere south.
-			SAY I see people sneakin' in shadows far south ... but I don't see where they go.
-			SAY I'd guess that if the thieves have a guild hall, it would be hidden underground.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY I'd hope we have no guild of thieves here!
+            SAY If I knew there was a thieves guild, I'd tell the guards first!
+            SAY I've heard rumors that thieves meet in the tanner's basement.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY My cousin says that thieves meet in a basement somewhere south.
+            SAY I see people sneakin' in shadows far south ... but I don't see where they go.
+            SAY I'd guess that if the thieves have a guild hall, it would be hidden underground.
+        ENDDO
+    ENDIF
 ON=*town hall*
 ON=*city hall*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY I hope thou hast had no trouble in Vesper, friend. The town hall is a southern island, one door south of the warriors' guild.
-			SAY I cannot guarantee that they can help thee there, but the town hall is one bridge away from the southern inn.
-			SAY Look thou to the southern side of Vesper... where the Soldiers' Guild is ... for the town hall.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY 'Tis on a southern island.
-			SAY The town hall is south of the warriors' guild.
-			SAY Look thou to the southern side of Vesper for the town hall.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY I hope thou hast had no trouble in Vesper, friend. The town hall is a southern island, one door south of the warriors' guild.
+            SAY I cannot guarantee that they can help thee there, but the town hall is one bridge away from the southern inn.
+            SAY Look thou to the southern side of Vesper... where the Soldiers' Guild is ... for the town hall.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY 'Tis on a southern island.
+            SAY The town hall is south of the warriors' guild.
+            SAY Look thou to the southern side of Vesper for the town hall.
+        ENDDO
+    ENDIF
 ON=*alchemist*
-	DORAND 3
-		SAY Indeed, we have an alchemist ... a very busy one, at that! Thou'lt find the shop to the very north of town.
-		SAY If thou'rt looking for potions, the shop thou needest is to the far north of Vesper, on the same island as the Jeweler.
-		SAY Look thou to the northern isle ... where the Bardic Guild is ... for the alchemist's shop.
-	ENDDO
+    DORAND 3
+        SAY Indeed, we have an alchemist ... a very busy one, at that! Thou'lt find the shop to the very north of town.
+        SAY If thou'rt looking for potions, the shop thou needest is to the far north of Vesper, on the same island as the Jeweler.
+        SAY Look thou to the northern isle ... where the Bardic Guild is ... for the alchemist's shop.
+    ENDDO
 ON=*mage*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY There are mages who will sell their talents, true enough. Merely look on the ground floor of their guildhall on the north island.
-			SAY The sorcerers get together in their guild hall on the north island. Those who wish to earn some coin can be found on the ground floor!
-			SAY Magic users aren't allergic to gold, and that's a fact. Look on the ground floor of that hall they've got on the northern island, and thou'lt find a mage who will do as thee bid.
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY I think I've seen a mage's sign ... somewhere north, perhaps.
-			SAY I don't know much about mages.
-			SAY Don't be silly. I have no truck with mages. If a machine can't do it, I won't do it.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY There are mages who will sell their talents, true enough. Merely look on the ground floor of their guildhall on the north island.
+            SAY The sorcerers get together in their guild hall on the north island. Those who wish to earn some coin can be found on the ground floor!
+            SAY Magic users aren't allergic to gold, and that's a fact. Look on the ground floor of that hall they've got on the northern island, and thou'lt find a mage who will do as thee bid.
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY I think I've seen a mage's sign ... somewhere north, perhaps.
+            SAY I don't know much about mages.
+            SAY Don't be silly. I have no truck with mages. If a machine can't do it, I won't do it.
+        ENDDO
+    ENDIF
 ON=*tailor*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY The tailor is on the eastern shore of the river. Take the bridge from the northern isle and then go south.
-			SAY We've a fine tailor, if a little difficult to get to. Make thy way to the east shore. The tailor and the bank are neighbors.
-			SAY The tailor is neighbor to the Sorcerer's Guild ... if thou dost not mind a watery path!
-		ENDDO
-	ELSE
-		DORAND 3
-			SAY I make mine own clothes, and only mine own.
-			SAY I might have seen a seamster's sign somewhere, but not on an island.
-			SAY A tailor, thou'rt wanting? Take a look off the eastern shore.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY The tailor is on the eastern shore of the river. Take the bridge from the northern isle and then go south.
+            SAY We've a fine tailor, if a little difficult to get to. Make thy way to the east shore. The tailor and the bank are neighbors.
+            SAY The tailor is neighbor to the Sorcerer's Guild ... if thou dost not mind a watery path!
+        ENDDO
+    ELSE
+        DORAND 3
+            SAY I make mine own clothes, and only mine own.
+            SAY I might have seen a seamster's sign somewhere, but not on an island.
+            SAY A tailor, thou'rt wanting? Take a look off the eastern shore.
+        ENDDO
+    ENDIF
 ON=*provisioner*
 ON=*supplies*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 6
-			SAY Thou'lt be wanting supplies, I take it? The provisioner keeps a shop to the north of town, on the shore.
-			SAY Our provisioner makes a brisk trade, with all the importing and exporting this city sees. His shop is just off the northern island where the Jeweler is found.
-			SAY Thou canst buy supplies at the Provisioner's shop, on the shore close by the northern island.
-			SAY Supplies can be had at the provisioner's shop. If thou'rt lucky, they'll be a new shipment in from the docks.
-			SAY The provisioner can sell thee just about anything thou couldst need. Look to the largest island on the south side of Vesper to find the shop.
-			SAY Provisions can be had for a price. Just bring thy coin to the shop on the north side of the largest southern island.
-		ENDDO
-	ELSE
-		DORAND 6
-			SAY I don't buy my supplies in Vesper.
-			SAY There's one north and one south, but I get confused after that.
-			SAY If I could afford such places, I'd know where they were.
-			SAY We got two, so I gets confused.
-			SAY I go to the one south, but they are both expensive.
-			SAY I go to the one north, but they are both expensive.
-		ENDDO
-	ENDIF
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 6
+            SAY Thou'lt be wanting supplies, I take it? The provisioner keeps a shop to the north of town, on the shore.
+            SAY Our provisioner makes a brisk trade, with all the importing and exporting this city sees. His shop is just off the northern island where the Jeweler is found.
+            SAY Thou canst buy supplies at the Provisioner's shop, on the shore close by the northern island.
+            SAY Supplies can be had at the provisioner's shop. If thou'rt lucky, they'll be a new shipment in from the docks.
+            SAY The provisioner can sell thee just about anything thou couldst need. Look to the largest island on the south side of Vesper to find the shop.
+            SAY Provisions can be had for a price. Just bring thy coin to the shop on the north side of the largest southern island.
+        ENDDO
+    ELSE
+        DORAND 6
+            SAY I don't buy my supplies in Vesper.
+            SAY There's one north and one south, but I get confused after that.
+            SAY If I could afford such places, I'd know where they were.
+            SAY We got two, so I gets confused.
+            SAY I go to the one south, but they are both expensive.
+            SAY I go to the one north, but they are both expensive.
+        ENDDO
+    ENDIF
 ON=*bank*
-	IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
-		DORAND 3
-			SAY Our bank is on the northmost island. Look for the jeweler and the painter's studio.
-			SAY Thou'rt wanting a bank? A withdrawal or a deposit, I wonder .... Thou'lt need to head to the northern isle of Vesper. It is somewhat to the north, where the river branches.
-			SAY Thou'rt looking for the bank? Look to the north, where the river first branches. The bank is the largest building on that isle.
+    IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
+        DORAND 3
+            SAY Our bank is on the northmost island. Look for the jeweler and the painter's studio.
+            SAY Thou'rt wanting a bank? A withdrawal or a deposit, I wonder .... Thou'lt need to head to the northern isle of Vesper. It is somewhat to the north, where the river branches.
+    		SAY Thou'rt looking for the bank? Look to the north, where the river first branches. The bank is the largest building on that isle.
 		ENDDO
 	ELSE
 		DORAND 3
@@ -562,7 +562,7 @@ ON=*capital*
 				SAY Britain ain't for me. I'd cut me mouth open.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 13
 				SAY Britain thou'rt askin' about? I'm told 'tis the biggest city in the land. Don't see what all t'fuss is about. The size of hereabouts is plenty big for me.
@@ -663,7 +663,7 @@ ON=*Trinsic*
 				SAY Trinsic? That's somewhere else, I'm pretty sure.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 12
 				SAY Trinsic? 'Tis near the Cape of Heroes, I think.
@@ -749,7 +749,7 @@ ON=*okllo*
 				SAY Ocllo? Sounds like the beginning of a joke!
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 6
 				SAY Ocllo? Doubt I heard of it.
@@ -826,7 +826,7 @@ ON=*jhelom*
 				SAY I heard that in Jhelom they'd kick thee in the teeth just as soon as look at thee.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Jhelom? 'Tis to be found at the very most northern tip of the largest Valarian Isles.
@@ -938,7 +938,7 @@ ON=*nujel'm*
 				SAY Nujel'm ...? I remember somethin' someone said 'bout an island and that it was wicked.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Tis far from most things, is Nujel'm. A good thing, too!
@@ -1051,7 +1051,7 @@ ON=*moonglow*
 				SAY They got it sweet in Moonglow, thou knows. Not a real worker in the lot of 'em
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Moonglow is on the southern tip of Verity isle.
@@ -1162,7 +1162,7 @@ ON=*cove*
 				SAY Hmmm. Cove. Never been there.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY Cove? I'm not sure I've ever been there.
@@ -1225,7 +1225,7 @@ ON=skara*brae
 				SAY I met a ranger from Skara Brae once.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Skara Brae is on an island due west of Britain.
@@ -1338,7 +1338,7 @@ ON=*minoc*
 				SAY There's a fair number of people who left here for Minoc. I don't know just why.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 17
 				SAY Minoc is in the northmost part of the realm, a bit to the east.
@@ -1447,7 +1447,7 @@ ON=*vesper*
 				SAY I don't even know where Vesper is.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 3
 				SAY Vesper is on the eastern coast of Britannia, to the north. It is Britannia's major trading port for the north sea
@@ -1534,7 +1534,7 @@ ON=bucs*den
 				SAY Buccaneer's Den ... unless it's named bad ... would be a pit of immorality and deceit.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 8
 				SAY Thou'rt in Buccaneer's Den.
@@ -1605,7 +1605,7 @@ ON=*magincia*
 				SAY Magincia! Lazy ... overindulged ... spoilt rotten ...richling snobs!
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND  17
 				SAY Magincia is an island city east of Britain.
@@ -1714,7 +1714,7 @@ ON=*yew*
 				SAY U. That's a stupid name for a city. They could at least add a few letters and make a word.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Yew is in the northwest region of Britannia.
@@ -1823,7 +1823,7 @@ ON=*wind*
 				SAY If there's such a place called Wind, it ain't known around here.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY Wind? 'Tis simply moving air.
@@ -1883,7 +1883,7 @@ ON=serpent's*hold
 				SAY I once met a warrior who trained at Serpent's Hold. Ominous looking, 'e was.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 18
 				SAY Serpent's Hold is on the largest island just east and south of the Cape of Heroes.
@@ -1996,7 +1996,7 @@ ON=*ruler*
 				SAY Lord British could do with spending some time with the common folk, I think.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 17
 				SAY Lord British is the ruler of Britannia.
@@ -2101,7 +2101,7 @@ ON=*virtue*
 				SAY Most people strive to be virtuous.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY I know many virtuous people.
@@ -2158,7 +2158,7 @@ ON=*avatar*
 				SAY 'Avatarrgh' is what a pirate says when he's killed whilst saying: 'Ave at thee'.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY Avahoo?
@@ -2215,7 +2215,7 @@ ON=*shrine*
 				SAY I don't know where shrines come from. They are good things, though. All folk know that.
 			ENDDO
 		ENDIF
-	ELIF ( <SRC.KARMA.NEUTRAL> )
+	elseif ( <SRC.KARMA.NEUTRAL> )
 		IF ( <COMPLEXITY.HIGH> || <COMPLEXITY.MEDIUM> )
 			DORAND 5
 				SAY A shrine is a magical place where healing takes place

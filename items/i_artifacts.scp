@@ -686,7 +686,7 @@ ON=@Create
 
 [ITEMDEF i_aegis]
 ID=i_shield_heater
-NAME=Aegis	//Ægis
+NAME=Aegis    //Ægis
 SelfRepair=5
 ReflectPhysicalDam=15
 IncreaseDefChance=15
@@ -1149,7 +1149,7 @@ ON=@TargOn_Item
       SRC.SYSMESSAGELOC color_text,1112594//"You cannot place gorgon lenses on this."
       RETURN 1
    ENDIF
-   IF (<ARGO.CONT>!=<SRC.FINDLAYER.layer_pack.UID>)
+   IF (<ARGO.CONT> != <SRC.FINDLAYER.layer_pack.UID>)
       SRC.SYSMESSAGELOC color_text,1061005//"The item must be in your backpack to enhance it."
       RETURN 1
    ENDIF
@@ -1310,7 +1310,7 @@ ON=@Timer
     TIMER=4
     UPDATE
     return 1
-   ELIF (<TYPE> == t_anim_active)
+   elseif (<TYPE> == t_anim_active)
     ATTR &= ~attr_move_never
    ENDIF
 
@@ -1367,7 +1367,7 @@ ON=@Timer
     TIMER=4
     UPDATE
     return 1
-   ELIF (<TYPE> == t_anim_active)
+   elseif (<TYPE> == t_anim_active)
     ATTR &= ~attr_move_never
    ENDIF
 

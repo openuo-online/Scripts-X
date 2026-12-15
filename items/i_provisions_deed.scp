@@ -58,14 +58,14 @@ ON=@Create
    ATTR=attr_newbie
    COLOR=034
 ON=@ClientTooltip
-   addcliloc 1060738,<MORE>	//value: ~1_val~
+   addcliloc 1060738,<MORE>    //value: ~1_val~
 ON=@AfterClick
    LOCAL.ClickMsgText .= ": <MORE>"
 ON=@DClick
    IF (<TOPOBJ> != <SRC>) || (<CONT.TYPE> != t_eq_bank_box)
     SRC.SYSMESSAGE That must be in your bank box to use it.
     return 1
-   ELIF (<SERV.FeatureTOL> & 02)	//FEATURE_TOL_VIRTUALGOLD
+   elseif (<SERV.FeatureTOL> & 02)    //FEATURE_TOL_VIRTUALGOLD
     SRC.VIRTUALGOLD += <MORE>
    ELSE
     SRC.GOLD += <MORE>
@@ -614,7 +614,7 @@ SUBSECTION=Multi Item Deeds
 DESCRIPTION=Bearskin Rug
 ON=@Create
    MORE=i_multi_rug_bearskin_w
-   
+
 [ITEMDEF i_deed_bearskin_rug_s]
 ID=i_deed
 NAME=Deed to a Bearskin Rug
@@ -634,7 +634,7 @@ SUBSECTION=Multi Item Deeds
 DESCRIPTION=Polar Bearskin Rug
 ON=@Create
    MORE=i_multi_rug_polarbear_w
-   
+
 [ITEMDEF i_deed_polarbear_rug_s]
 ID=i_deed
 NAME=Deed to a Polar Bearskin Rug
@@ -654,7 +654,7 @@ SUBSECTION=Multi Item Deeds
 DESCRIPTION=Garden Shed
 ON=@Create
    MORE=m_garden_shed_south
-   
+
 [ITEMDEF i_deed_gardenshed_east]
 ID=i_deed
 NAME=Deed to a Garden Shed

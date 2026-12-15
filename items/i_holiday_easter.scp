@@ -83,10 +83,10 @@ ON=@Create
 [TYPEDEF t_golden_easter_goose]
 ON=@ClientTooltip
    IF (<MORE1>)
-    addcliloc 1154089	//The goose contains an egg!
+    addcliloc 1154089    //The goose contains an egg!
    ENDIF
 ON=@DClick
-   IF (<DISPID>==i_golden_easter_goose_south) || (<DISPID>==i_golden_easter_goose_east)
+   IF (<DISPID> == i_golden_easter_goose_south) || (<DISPID> == i_golden_easter_goose_east)
     IF (<MORE1>)
      SERV.NEWITEM {i_easter_egg_gold 1 i_easter_egg_silver 1 i_easter_egg_bronze 1}
      NEW.BOUNCE
@@ -95,7 +95,7 @@ ON=@DClick
     ENDIF
     DISPID=<eval <DISPIDDEC>+1>
     TIMERF 2,DISPID=<eval <DISPIDDEC>+5>
-   ELIF (<DISPID>==i_golden_easter_goose_south_open) || (<DISPID>==i_golden_easter_goose_east_open)
+   elseif (<DISPID> == i_golden_easter_goose_south_open) || (<DISPID> == i_golden_easter_goose_east_open)
     DISPID=<eval <DISPIDDEC>-1>
     TIMERF 2,DISPID=<eval <DISPIDDEC>-5>
    ENDIF
@@ -110,7 +110,7 @@ CATEGORY=Easter
 SUBSECTION=Decoration
 DESCRIPTION=Easter Egg (gem)
 ON=@DClick
-   DISPID=<QVAL (<DISPID>==i_easter_egg_gem)? 04cfd : i_easter_egg_gem>
+   DISPID=<QVAL (<DISPID> == i_easter_egg_gem)? 04cfd : i_easter_egg_gem>
    UPDATE
    return 1
 

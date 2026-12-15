@@ -8,7 +8,6 @@ VERSION=X1
 
 This file contains custom monsters that are NOT based on human/elf bodies.
 
-
 /////////////
 // Animals //
 /////////////
@@ -780,8 +779,8 @@ ON=@Create
    RESENERGY={20 30}
    RESFIRE={30 40}
    RESPOISON={75 100}
-   //BREATH.ANIM=i_fx_explode		//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode        //explosion id
+   //BREATH.TYPE=3                // Follow target
    BREATH.HUE=0480
 ON=@CreateLoot
    ITEM=loot_ai_hard
@@ -900,8 +899,8 @@ ON=@Create
    RESENERGY={30 40}
    RESFIRE=100
    RESPOISON=100
-   //BREATH.ANIM=i_fx_explode		//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode        //explosion id
+   //BREATH.TYPE=3                // Follow target
 ON=@CreateLoot
    ITEM=loot_ai_hard
    ITEM=loot_dragon
@@ -937,8 +936,8 @@ ON=@Create
    RESENERGY={30 40}
    RESFIRE=100
    RESPOISON={50 60}
-   //BREATH.ANIM=i_fx_explode		//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode        //explosion id
+   //BREATH.TYPE=3                // Follow target
 ON=@CreateLoot
    ITEM=loot_drake
 
@@ -974,8 +973,8 @@ ON=@Create
    RESENERGY={30 40}
    RESFIRE=100
    RESPOISON={50 60}
-   //BREATH.ANIM=i_fx_explode		//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode        //explosion id
+   //BREATH.TYPE=3                // Follow target
 ON=@CreateLoot
    ITEM=loot_drake
 
@@ -1011,8 +1010,8 @@ ON=@Create
    RESENERGY=100
    RESFIRE={20 30}
    RESPOISON={50 60}
-   //BREATH.ANIM=i_fx_explode		//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode        //explosion id
+   //BREATH.TYPE=3                // Follow target
 ON=@CreateLoot
    ITEM=loot_drake
 
@@ -1047,8 +1046,8 @@ ON=@Create
    RESENERGY={40 50}
    RESFIRE={50 60}
    RESPOISON={50 60}
-   //BREATH.ANIM=i_fx_explode		//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode        //explosion id
+   //BREATH.TYPE=3                // Follow target
 ON=@CreateLoot
    ITEM=loot_ai_hard
    ITEM=loot_drake
@@ -1085,8 +1084,8 @@ ON=@Create
    RESENERGY={50 60}
    RESFIRE=100
    RESPOISON={50 60}
-   //BREATH.ANIM=i_fx_explode		//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode        //explosion id
+   //BREATH.TYPE=3                // Follow target
 ON=@CreateLoot
    ITEM=loot_ai_hard
    ITEM=loot_drake
@@ -1123,8 +1122,8 @@ ON=@Create
    RESENERGY={50 60}
    RESFIRE={40 50}
    RESPOISON={50 60}
-   //BREATH.ANIM=i_fx_explode		//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode        //explosion id
+   //BREATH.TYPE=3                // Follow target
 ON=@CreateLoot
    ITEM=loot_ai_hard
    ITEM=loot_drake
@@ -1161,8 +1160,8 @@ ON=@Create
    RESENERGY=100
    RESFIRE={40 50}
    RESPOISON={50 60}
-   //BREATH.ANIM=i_fx_explode		//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode        //explosion id
+   //BREATH.TYPE=3                // Follow target
 ON=@CreateLoot
    ITEM=loot_ai_hard
    ITEM=loot_drake
@@ -1470,8 +1469,8 @@ ON=@Create
    RESENERGY={20 30}
    RESFIRE={70 80}
    RESPOISON={90 100}
-   //BREATH.ANIM=i_fx_explode		//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode        //explosion id
+   //BREATH.TYPE=3                // Follow target
 ON=@CreateLoot
    ITEM=loot_ai_hard
    ITEM=loot_demon_elder
@@ -1655,7 +1654,7 @@ ON=@CreateLoot
 // Swamp Dragon, it has one extra feature. It comes with a permanent set
 // of Dragon Barding applied that grants a 12% damage reduction to it's
 // rider in PvM combat."
-// The one who uses this item (i_pet_dragon_paroxysmus) will shatter it, releasing the creature 
+// The one who uses this item (i_pet_dragon_paroxysmus) will shatter it, releasing the creature
 // which will instantly bond to him/her as a pet.
 ID=c_armored_swamp_dragon
 NAME=Swamp Dragon of Paroxysmus
@@ -1794,8 +1793,8 @@ ON=@Create
    RESENERGY={40 50}
    RESFIRE={10 20}
    RESPOISON={10 20}
-   //BREATH.ANIM=i_fx_explode		//explosion id
-   //BREATH.TYPE=3				// Follow target
+   //BREATH.ANIM=i_fx_explode        //explosion id
+   //BREATH.TYPE=3                // Follow target
 ON=@CreateLoot
    ITEM=loot_demon_elder
 

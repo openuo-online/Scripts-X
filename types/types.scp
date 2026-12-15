@@ -6,14 +6,14 @@ VERSION=X1
 
 [TYPEDEF t_shrine]
 ON=@ContextMenuRequest
-SRC.AddContextEntry 101,3006195,<QVAL (<SRC.FLAGS> & statf_dead)? 0:1>	//Resurrect
+SRC.AddContextEntry 101,3006195,<QVAL (<SRC.FLAGS> & statf_dead)? 0:1>    //Resurrect
 
 ON=@ContextMenuSelect
-IF (<ARGN>==101) && (<SRC.FLAGS> & statf_dead)
+IF (<ARGN> == 101) && (<SRC.FLAGS> & statf_dead)
  SRC.RESURRECT
 ENDIF
 
-[TYPEDEF t_chest_trap]	// FIXME: does the spell work?
+[TYPEDEF t_chest_trap]    // FIXME: does the spell work?
 // Replace the TYPE of any container with this custom TYPE
 // 1. Check tinkering
 // 2. Check tools (no, 50% blow up)
@@ -84,7 +84,7 @@ ON=@DClick
    RETURN 1
 ON=@TargOn_Item
    IF (!STRCMPI(i_cake_tiered,<ARGO.DEFNAME>))
-      IF (<ARGO.TOPOBJ>!=<SRC>)
+      IF (<ARGO.TOPOBJ> != <SRC>)
          SRC.SYSMESSAGELOC color_text,1042001//"That must be in your backpack for you to use it."
          RETURN 1
       ENDIF
@@ -96,7 +96,6 @@ ON=@TargOn_Item
    ENDIF
    //FIXME: wheel of cheese and pie should be carved like this
    RETURN 1
-
 
 [TYPEDEF t_plantclipping_tool]
 // This TYPEDEF works best when applied as the TYPE on a custom item
@@ -112,7 +111,7 @@ ON=@ClientToolTip
 ON=@ContextMenuRequest
    SRC.AddContextEntry 101,5089//"Type"
 ON=@ContextMenuSelect
-   IF (<TOPOBJ.UID>!=<SRC>)// && !(<SRC.ISGM>)
+   IF (<TOPOBJ.UID> != <SRC>)// && !(<SRC.ISGM>)
       SRC.SYSMESSAGELOC color_text,1042001//"That must be in your backpack for you to use it."
       RETURN 1
    ENDIF
@@ -126,7 +125,7 @@ ON=@ContextMenuSelect
    RESENDTOOLTIP
    RETURN 1
 ON=@DClick
-   IF (<TOPOBJ.UID>!=<SRC>)// && !(<SRC.ISGM>)
+   IF (<TOPOBJ.UID> != <SRC>)// && !(<SRC.ISGM>)
       SRC.SYSMESSAGELOC color_text,1042001//"That must be in your backpack for you to use it."
       RETURN 1
    ENDIF
@@ -134,7 +133,7 @@ ON=@DClick
    TARGET
    RETURN 1
 ON=@TargOn_Item
-   IF (<SRC.TARG.TOPOBJ.UID>!=<SRC>)// && !(<SRC.ISGM>)
+   IF (<SRC.TARG.TOPOBJ.UID> != <SRC>)// && !(<SRC.ISGM>)
       SRC.SYSMESSAGELOC color_text,1042001//"That must be in your backpack for you to use it."
       RETURN 1
    ENDIF
@@ -159,8 +158,8 @@ ON=@TargOn_Item
    ENDIF
    RETURN 1
 
-
 [TYPEDEF t_aquarium_item]
+
 [TYPEDEF t_aquarium]
 // If an item is of TYPE=t_container it can also have a TEVENTS=t_aquarium added
 // to it, in which case, it allows only t_fish and t_aquarium_item objects to be
@@ -173,7 +172,7 @@ ON=@TargOn_Item
 //    ENDFOR
 // ON=@DropOn_Self
 //    //Only allow aquarium items and fish
-//    IF (<ARGO.TYPE>!=t_aquarium_item) && (<ARGO.TYPE>!=t_fish)
+//    IF (<ARGO.TYPE> != t_aquarium_item) && (<ARGO.TYPE> != t_fish)
 //       RETURN 1
 //    ENDIF
 ON=@DClick
@@ -182,9 +181,9 @@ SOUND 05a4
 return 1
 
 ON=@ClientTooltip
-SRC.ADDCLILOC 1074247,<dTAG0.LiveCreatures>,30	//Live Creatures: ~1_NUM~ / ~2_MAX~
+SRC.ADDCLILOC 1074247,<dTAG0.LiveCreatures>,30    //Live Creatures: ~1_NUM~ / ~2_MAX~
 IF (<TAG0.Decorations>)
-   SRC.ADDCLILOC 1074249,<dTAG0.Decorations>	//Decorations: ~1_NUM~
+   SRC.ADDCLILOC 1074249,<dTAG0.Decorations>    //Decorations: ~1_NUM~
 ENDIF
 
 ON=@DropOn_Self
@@ -199,7 +198,7 @@ ELSE
    IF !(<ARGO.TAG0.AquariumDecoration>)
       SRC.SYSMESSAGE The aquarium can not hold that item.
       return 1
-   ELIF (<RESCOUNT> >= 125)
+   elseif (<RESCOUNT> >= 125)
       SRC.SYSMESSAGE The decoration will not fit in the aquarium.
       return 1
    ENDIF
@@ -208,16 +207,15 @@ ELSE
 ENDIF
 TIMERF 1,RESENDTOOLTIP
 
-
 [TYPEDEF t_map_treasure]
 ON=@DClick
 IF (<TOPOBJ> != <SRC>)
  SRC.SYSMESSAGE <DEFMSG.reach_fail>
  return 1
-ELIF !(<MORE1>)
+elseif !(<MORE1>)
  TreasureMap_Decode
  return 1
-ELIF (<TreasureMap_CanDig>)
+elseif (<TreasureMap_CanDig>)
  TreasureMap_Dig
  return 1
 ENDIF
@@ -226,34 +224,34 @@ return 0
 
 ON=@ClientToolTip
 IF (<MOREM> == 0)
- SRC.ADDCLILOC 1041502	//for somewhere in Felucca
-ELIF (<MOREM> == 1)
- SRC.ADDCLILOC 1041503	//for somewhere in Trammel
-ELIF (<MOREM> == 2)
- SRC.ADDCLILOC 1060850	//for somewhere in Ilshenar
-ELIF (<MOREM> == 3)
- SRC.ADDCLILOC 1060851	//for somewhere in Malas
-ELIF (<MOREM> == 4)
- SRC.ADDCLILOC 1115645	//for somewhere in Tokuno Islands
-ELIF (<MOREM> == 5)
- SRC.ADDCLILOC 1115646	//for somewhere in Ter Mur
+ SRC.ADDCLILOC 1041502    //for somewhere in Felucca
+elseif (<MOREM> == 1)
+ SRC.ADDCLILOC 1041503    //for somewhere in Trammel
+elseif (<MOREM> == 2)
+ SRC.ADDCLILOC 1060850    //for somewhere in Ilshenar
+elseif (<MOREM> == 3)
+ SRC.ADDCLILOC 1060851    //for somewhere in Malas
+elseif (<MOREM> == 4)
+ SRC.ADDCLILOC 1115645    //for somewhere in Tokuno Islands
+elseif (<MOREM> == 5)
+ SRC.ADDCLILOC 1115646    //for somewhere in Ter Mur
 ENDIF
 
 ON=@ContextMenuRequest
 IF !(<MORE1>)
- SRC.AddContextEntry 120,6147,<QVAL (<TOPOBJ> == <SRC>)? 0:1>	//Decode Map
+ SRC.AddContextEntry 120,6147,<QVAL (<TOPOBJ> == <SRC>)? 0:1>    //Decode Map
 ELSE
- SRC.AddContextEntry 121,6148,<QVAL (<TOPOBJ> == <SRC>)? 0:1>	//Dig For Treasure
+ SRC.AddContextEntry 121,6148,<QVAL (<TOPOBJ> == <SRC>)? 0:1>    //Dig For Treasure
 ENDIF
 
 ON=@ContextMenuSelect
 IF (<TOPOBJ> != <SRC>)
  return 1
-ELIF (<ARGN> == 120)
+elseif (<ARGN> == 120)
  IF !(<MORE1>)
   TreasureMap_Decode
  ENDIF
-ELIF (<ARGN> == 121)
+elseif (<ARGN> == 121)
  IF (<TreasureMap_CanDig>)
   TreasureMap_Dig
  ENDIF
@@ -261,33 +259,33 @@ ENDIF
 
 [TYPEDEF t_mounted_pixie]
 ON=@DClick
-   IF (<DEFNAME>==i_mounted_pixie_1)//dark green girlie voice
+   IF (<DEFNAME> == i_mounted_pixie_1)//dark green girlie voice
       DORAND 4
          SRC.SOUND 0555//"ouch, OUCH, Owieeeee"
          SRC.SOUND 0556//"Pleaseeeeee"
          SRC.SOUND 0557//"Help meeee"
          SRC.SOUND 0558//"Let me downn"
       ENDDO
-   ELIF (<DEFNAME>==i_mounted_pixie_2)//orange male voice
+   elseif (<DEFNAME> == i_mounted_pixie_2)//orange male voice
       DORAND 4
          SRC.SOUND 0559//"Oh man, come on! I am beggin you!"
          SRC.SOUND 055a//"Lemme out!"
          SRC.SOUND 055b//"Ph-phleasseeee!"
          SRC.SOUND 055c//"Help me!"
       ENDDO
-   ELIF (<DEFNAME>==i_mounted_pixie_3)//blue
+   elseif (<DEFNAME> == i_mounted_pixie_3)//blue
       DORAND 3
          SRC.SOUND 055d//"Let me down!"
          SRC.SOUND 055e//"Phhleeaseeeeee!"
          SRC.SOUND 055f//"Halp meee!"
       ENDDO
-   ELIF (<DEFNAME>==i_mounted_pixie_4)//light green
+   elseif (<DEFNAME> == i_mounted_pixie_4)//light green
       DORAND 3
          SRC.SOUND 0560//"Help meeeeee!"
          SRC.SOUND 0561//"Let me down!"
          SRC.SOUND 0562//"Phhleeaseeeeee!"
       ENDDO
-   ELIF (<DEFNAME>==i_mounted_pixie_5)//pink
+   elseif (<DEFNAME> == i_mounted_pixie_5)//pink
       DORAND 3
          SRC.SOUND 0563//"Let me down"
          SRC.SOUND 0564//"Pleaseeee"
@@ -296,18 +294,16 @@ ON=@DClick
    ENDIF
    RETURN 1
 
-
 [TYPEDEF t_portrait_creepy]
 ON=@DClick
    FLIP
    SRC.SOUND 056a//howl
    RETURN 1
 
-
 [TYPEDEF t_mailbox]
 //FIXME: Implement keys, secure locks, pickable locks, and traps.
 // ON=@Create
-// 	attr=010
+//     attr=010
 ON=@Dropon_Self
     if !<rescount>
         args=<dupelist>
@@ -315,12 +311,11 @@ ON=@Dropon_Self
         update
     endif
 ON=@PickUp_Self
-    if <rescount>==1 // && <dispid>!=<dupeitem>
+    if <rescount> == 1 // && <dispid> != <dupeitem>
         dispid=<dupeitem>
         update
     endif
 
-//////////////////////////
 // Dungeon Chest Typedefs
 [typedef t_dungeon_chest]
 on=@click
@@ -328,12 +323,12 @@ message <serv.itemdef.<dispid>.name>
 return 1
 
 on=@dclick //Activate the decay if chest is unlock
-if (<type>==t_container)
+if (<type> == t_container)
    timer=180
 endif
 
 on=@spelleffect
-if (<argn1>==23) && ((<type>==t_container_locked) || (<isevent.t_container_locked>))
+if (<argn1> == 23) && ((<type> == t_container_locked) || (<isevent.t_container_locked>))
   src.sysmessage You can not unlock this with that spell.
   return 1
 endif
@@ -351,20 +346,20 @@ endif
 //LINK - uid of the player who trapped the container
 
 on=@dclick
-if (<type>!=t_container_locked) 	//don't fire if the container is locked and doesnt open
-  if (<src.distance <uid>> > 2) && (<src.action>==skill_magery) && (<src.actarg1>==21)	//using telekenisis
+if (<type> != t_container_locked)     //don't fire if the container is locked and doesnt open
+  if (<src.distance <uid>> > 2) && (<src.action> == skill_magery) && (<src.actarg1> == 21)    //using telekenisis
     local.telekinesis=1
   endif
   args=<morep>
-  if (<morex>==1)	//dart trap
+  if (<morex> == 1)    //dart trap
     src.damage <qval <local.telekinesis>?0:<morey>> dam_physical <link>
     src.effect 3,i_xbolt,6,15,1,0
     src.sound 548
-  elseif (<morex>==3)	//poison trap
+  elseif (<morex> == 2)    //poison trap
     src.damage <qval <local.telekinesis>?0:<morey>> dam_poison <link>
     src.effect 3,i_trap_gas,6,25,1,0
     src.sound 560
-  elseif (<morex>==3)		//explosion trap
+  elseif (<morex> == 3)        //explosion trap
     src.damage <qval <local.telekinesis>?0:<morey>> dam_fire <link>
     src.effect 3,i_fx_explode,6,15,1,0
     src.sound 283
@@ -373,7 +368,6 @@ if (<type>!=t_container_locked) 	//don't fire if the container is locked and doe
   message You set off a trap!
   events=-t_trapped_container
 endif
-
 
 [TYPEDEF t_chicken_coop]
 // Used to raise fighting chickens!
@@ -390,16 +384,16 @@ ON=@ClientToolTip
    ENDIF
    addcliloc 1071250,<dTAG0.StablesUsed>,<dTAG0.StablesMax>//"~/~ stable stalls used."
 ON=@ContextMenuRequest
-   IF (<TAG0.StableOwner>==<SRC>)
+   IF (<TAG0.StableOwner> == <SRC>)
       SRC.AddContextEntry 101,3006126//"Stable Pet"//1112556//"Stable a chicken"
       SRC.AddContextEntry 102,3006181//"Summon your pet"//1112557//"Claim a chicken"
    ENDIF
 ON=@ContextMenuSelect
-   IF (<TAG0.StableOwner>!=<SRC>)
+   IF (<TAG0.StableOwner> != <SRC>)
       SRC.SYSMESSAGELOC color_text,1113204//"The chickens stabled in this coop belong to someone else!"
       RETURN 1
    ENDIF
-   IF (<ARGN>==101)
+   IF (<ARGN> == 101)
       IF (<dTAG0.StablesUsed> >= <dTAG0.StablesMax>)
          SRC.SYSMESSAGELOC color_text,1114325//"There is no more room in your chicken coop!"
          RETURN 1
@@ -407,15 +401,22 @@ ON=@ContextMenuSelect
       //1112559//"Which chicken do you wish to stable?"
       //1112558//"You may only stable chickens in the chicken coop"
    ENDIF
-   IF (<ARGN>==102)
+   IF (<ARGN> == 102)
       //1080048//"Select a pet to retrieve from the stable:"
    ENDIF
 
 [TYPEDEF t_masonry_tool]
+
 [TYPEDEF t_glassblowing_tool]
+
 [TYPEDEF t_arcane_circle]
-[TYPEDEF t_weapon_throwing]//Throwing skill comes back to thrower
-[TYPEDEF t_weapon_thrown]//Throwing skill stays at target
+
+// Throwing skill comes back to thrower.
+[TYPEDEF t_weapon_throwing]
+
+// Throwing skill stays at target.
+[TYPEDEF t_weapon_thrown]
+
 [TYPEDEF t_soulforge]
 
 [EOF]

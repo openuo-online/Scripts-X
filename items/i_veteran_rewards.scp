@@ -590,16 +590,16 @@ SUBSECTION=Year 7
 DESCRIPTION=Sewing Machine
 DUPELIST=09a49
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == 09a38)
          DISPID=09a48
-      ELIF (<DISPID> == 09a40)
+      elseif (<DISPID> == 09a40)
          DISPID=09a49
-      ELIF (<DISPID> == i_sewing_machine)
+      elseif (<DISPID> == i_sewing_machine)
          DISPID=09a38
-      ELIF (<DISPID> == 09a49)
+      elseif (<DISPID> == 09a49)
          DISPID=09a40
       ENDIF
       UPDATE
@@ -748,7 +748,7 @@ ON=@Dclick
    IF (<DISPID> == i_coral_the_owl)
       LOCAL.DISP = 09aa5
       DISPID=09a9b
-   ELIF (<DISPID> == 09aa6)
+   elseif (<DISPID> == 09aa6)
       LOCAL.DISP = 09aa6
       DISPID = 09aa0
    ENDIF
@@ -773,16 +773,16 @@ SUBSECTION=Year 7
 DESCRIPTION=Smithing Press
 DUPELIST=09aa9
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == 09a81)
          DISPID=09aa8
-      ELIF (<DISPID> == 09a89)
+      elseif (<DISPID> == 09a89)
          DISPID=09aa9
-      ELIF (<DISPID> == i_smithing_press)
+      elseif (<DISPID> == i_smithing_press)
          DISPID=09a81
-      ELIF (<DISPID> == 09aa9)
+      elseif (<DISPID> == 09aa9)
          DISPID=09a89
       ENDIF
       UPDATE
@@ -814,16 +814,16 @@ SUBSECTION=Year 7
 DESCRIPTION=Spinning Lathe
 DUPELIST=09c24
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_spinning_lathe)
          DISPID=09c1b
-      ELIF (<DISPID> == 09c1b)
+      elseif (<DISPID> == 09c1b)
          DISPID=09c1a
-      ELIF (<DISPID> == 09c24)
+      elseif (<DISPID> == 09c24)
          DISPID=09c25
-      ELIF (<DISPID> == 09c25)
+      elseif (<DISPID> == 09c25)
          DISPID=09c24
       ENDIF
       UPDATE
@@ -896,16 +896,16 @@ SUBSECTION=Year 7
 DESCRIPTION=Fletching Station
 DUPELIST=09c38
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_fletching_station)
          DISPID=09c2f
-      ELIF (<DISPID> == 09c2f)
+      elseif (<DISPID> == 09c2f)
          DISPID=09c2e
-      ELIF (<DISPID> == 09c38)
+      elseif (<DISPID> == 09c38)
          DISPID=09c39
-      ELIF (<DISPID> == 09c39)
+      elseif (<DISPID> == 09c39)
          DISPID=09c38
       ENDIF
       UPDATE
@@ -980,7 +980,7 @@ SUBSECTION=Year 7
 DESCRIPTION=Fletching Station (rack)
 DUPELIST=09c44
 ON=@DropOn_Self
-   IF (<ARGO.BASEID> != i_arrow_fletching)	//fletcher's tools
+   IF (<ARGO.BASEID> != i_arrow_fletching)    //fletcher's tools
       SRC.SYSMESSAGE The container cannot hold that type of object.
    ENDIF
 
@@ -1015,16 +1015,16 @@ SUBSECTION=Year 7
 DESCRIPTION=Alchemy Station
 DUPELIST=09d8e
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_alchemy_station)
          DISPID=09d84
-      ELIF (<DISPID> == 09d84)
+      elseif (<DISPID> == 09d84)
          DISPID=09d83
-      ELIF (<DISPID> == 09d8e)
+      elseif (<DISPID> == 09d8e)
          DISPID=09d8f
-      ELIF (<DISPID> == 09d8f)
+      elseif (<DISPID> == 09d8f)
          DISPID=09d8e
       ENDIF
       UPDATE
@@ -1110,18 +1110,18 @@ SUBSECTION=Year 7
 DESCRIPTION=BBQ Smoker
 DUPELIST=09d9e
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_bbq_smoker)
          SOUND=02B
          DISPID=09d99
-      ELIF (<DISPID> == 09d99)
+      elseif (<DISPID> == 09d99)
          DISPID=09d98
-      ELIF (<DISPID> == 09d9e)
+      elseif (<DISPID> == 09d9e)
          SOUND=02B
          DISPID=09d9f
-      ELIF (<DISPID> == 09d9f)
+      elseif (<DISPID> == 09d9f)
          DISPID=09d9e
       ENDIF
       UPDATE
@@ -1186,18 +1186,18 @@ DUPELIST=09ff1
 ON=@Create
    MOREZ=29
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == i_enchanted_writing_desk)
          // SOUND=
          DISPID=09feb
-      ELIF (<DISPID> == 09feb)
+      elseif (<DISPID> == 09feb)
          DISPID=09fea
-      ELIF (<DISPID> == 09ff1)
+      elseif (<DISPID> == 09ff1)
          // SOUND=
          DISPID=09ff2
-      ELIF (<DISPID> == 09ff2)
+      elseif (<DISPID> == 09ff2)
          DISPID=09ff1
       ENDIF
       UPDATE
@@ -1640,7 +1640,7 @@ DUPEITEM=0a0ee
 [ITEMDEF 0a20a]
 DEFNAME=i_embroidery_tool
 TAG.EventName=e_embroidered
-TAG.DialogTitleCliloc=1158846	//<CENTER>Embroidery Tool</CENTER>
+TAG.DialogTitleCliloc=1158846    //<CENTER>Embroidery Tool</CENTER>
 TAG.DialogMsgSuccess="You embroider the object."
 TAG.DialogMsgRemove="You remove the embroidery from the object."
 TAG.DialogMsgFailed="The embroidery failed."
@@ -1651,11 +1651,11 @@ ON=@Create
    ATTR=attr_newbie
    USESMAX=10
 ON=@ClientTooltip
-   SRC.ADDCLILOC 1076220	//4th Year Veteran Reward
+   SRC.ADDCLILOC 1076220    //4th Year Veteran Reward
 ON=@DClick
    IF (<TOPOBJ> != <SRC>)
       SRC.SYSMESSAGE This item must be in your backpack to be used.
-   ELIF (<USESCUR> <= 0)
+   elseif (<USESCUR> <= 0)
       SRC.SYSMESSAGE There are no charges left on this embroidery tool.
    ELSE
       TARGET Select an object to embroider
@@ -1664,7 +1664,7 @@ ON=@DClick
 ON=@TargOn_Item
    IF (<ARGO.TOPOBJ> != <SRC>)
       SRC.SYSMESSAGE The selected item is not accessible to engrave.
-   ELIF (<ARGO.TYPE> != t_clothing)
+   elseif (<ARGO.TYPE> != t_clothing)
       SRC.SYSMESSAGE The selected item cannot be embroidered by this tool.
    ELSE
       SRC.CTAG.EngravingTool=<UID>
@@ -1683,9 +1683,9 @@ REF2=<CTAG0.EngravingItem>
 CTAG.EngravingTool=
 CTAG.EngravingItem=
 IF (<ISEMPTY <ARGS>>)
-	SYSMESSAGE The name entered was empty.
-	return 1
-ELIF <EVAL STRLEN(<ARGS>)> > 20
+    SYSMESSAGE The name entered was empty.
+    return 1
+elseif <EVAL STRLEN(<ARGS>)> > 20
   SYSMESSAGE That name is too long (20 chars max).
   return 1
 ENDIF
@@ -1697,7 +1697,7 @@ REF2.RESENDTOOLTIP 1
 
 [TYPEDEF e_embroidered]
 ON=@ClientTooltip
-   ADDCLILOC 1158847,<TAG.Engraved>	//Embroidered: ~1_MESSAGE~
+   ADDCLILOC 1158847,<TAG.Engraved>    //Embroidered: ~1_MESSAGE~
 
 [ITEMDEF 0a211]
 DEFNAME=i_tinker_bench_stool
@@ -1722,20 +1722,20 @@ CATEGORY=Veteran Rewards
 SUBSECTION=Year 7
 DESCRIPTION=Tinker Bench
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == 0a212)
          DISPID=0a213
          MESSAGE @,,2 1157072 // *You douse the fire*
-      ELIF (<DISPID> == 0a213)
+      elseif (<DISPID> == 0a213)
          DISPID=0a212
          SOUND=02B
          MESSAGE @,,2 1157073 // *You ignite the fire*
-      ELIF (<DISPID> == 0a21a)
+      elseif (<DISPID> == 0a21a)
          DISPID=0a21b
          MESSAGE @,,2 1157072
-      ELIF (<DISPID> == 0a21b)
+      elseif (<DISPID> == 0a21b)
          DISPID=0a21a
          SOUND=02B
          MESSAGE @,,2 1157073
@@ -1803,20 +1803,20 @@ CATEGORY=Veteran Rewards
 SUBSECTION=Year 5
 DESCRIPTION=Repair Bench
 ON=@ContextMenuRequest
-   SRC.AddContextEntry 101,1155742	//Toggle: On/Off
+   SRC.AddContextEntry 101,1155742    //Toggle: On/Off
 ON=@ContextMenuSelect
    IF (<ARGN> == 101)
       IF (<DISPID> == 0a277)
          DISPID=0a278
          MESSAGE @,,2 1157074 // *You switch off the apparatus*
-      ELIF (<DISPID> == 0a278)
+      elseif (<DISPID> == 0a278)
          DISPID=0a277
          // SOUND=
          MESSAGE @,,2 1157075 // *You switch on the apparatus*
-      ELIF (<DISPID> == 0a27e)
+      elseif (<DISPID> == 0a27e)
          DISPID=0a27f
          MESSAGE @,,2 1157074
-      ELIF (<DISPID> == 0a27f)
+      elseif (<DISPID> == 0a27f)
          DISPID=0a27e
          // SOUND=
          MESSAGE @,,2 1157075
@@ -1880,9 +1880,9 @@ DUPEITEM=0a277
 
 resizepic 0 0 06db 370 470
 gumppic 82 0 06e4
-xmfhtmltok 10 10 350 18 0 0 0 1114513 @#1158860		//<div align=center>Repair Bench</div>
-xmfhtmlgumpcolor 118 57 190 20 1158878 0 0 32736	//Skill
-xmfhtmlgumpcolor 213 57 190 20 1158879 0 0 32736	//Charges
+xmfhtmltok 10 10 350 18 0 0 0 1114513 @#1158860        //<div align=center>Repair Bench</div>
+xmfhtmlgumpcolor 118 57 190 20 1158878 0 0 32736    //Skill
+xmfhtmlgumpcolor 213 57 190 20 1158879 0 0 32736    //Charges
 
 FOR 0 6
    ARGS=<DEF.RepairBenchDialog.<dLOCAL._FOR>>
@@ -1895,7 +1895,7 @@ FOR 0 6
 ENDFOR
 
 button 70 407 5601 5605 1 0 1
-xmfhtmlgumpcolor 95 407 200 30 1153100 0 0 32767	//Add Charges
+xmfhtmlgumpcolor 95 407 200 30 1153100 0 0 32767    //Add Charges
 
 //TO-DO: Add missing functionality
 [DIALOG d_repair_bench BUTTON]
@@ -1910,13 +1910,13 @@ ARGS=<DEF.RepairBenchDialog.<eval <ARGN>-200>>
 SRC.SYSMESSAGE You clear all the <ARGV2> charges from the bench.
 
 [DEFNAME RepairBenchDialogEntries]
-RepairBenchDialog.0	01eb8, 1044097, Tinkering , 50.0
-RepairBenchDialog.1	00fb4, 1044067, Blacksmithing, 50.0
-RepairBenchDialog.2	01034, 1044071, Carpentry, 50.0
-RepairBenchDialog.3	00f9d, 1044094, Tailoring, 50.0
-RepairBenchDialog.4	012b3, 1072392, Masonry, 50.0
-RepairBenchDialog.5	04516, 1072393, Glassblowing, 50.0
-RepairBenchDialog.6	01022, 1015156, Fletching, 50.0
+RepairBenchDialog.0    01eb8, 1044097, Tinkering , 50.0
+RepairBenchDialog.1    00fb4, 1044067, Blacksmithing, 50.0
+RepairBenchDialog.2    01034, 1044071, Carpentry, 50.0
+RepairBenchDialog.3    00f9d, 1044094, Tailoring, 50.0
+RepairBenchDialog.4    012b3, 1072392, Masonry, 50.0
+RepairBenchDialog.5    04516, 1072393, Glassblowing, 50.0
+RepairBenchDialog.6    01022, 1015156, Fletching, 50.0
 
 ////////////
 // Multis //

@@ -109,7 +109,7 @@ dtext 285 95 0c1 Weight
 
 IF (<AMOUNT> > 1)
  ARGS = "(<fval <BASEWEIGHT>> x <AMOUNT>)"
-ELIF (<WEIGHT> != <BASEWEIGHT>)
+elseif (<WEIGHT> != <BASEWEIGHT>)
  ARGS = "(<fval <BASEWEIGHT>> + <fval <WEIGHT>-<BASEWEIGHT>>)"
 ENDIF
 dcroppedtext 360 95 125 20 1000 <fval <WEIGHT>> <ARGS>
@@ -322,7 +322,7 @@ ON=136
 TRYP 4 INPDLG DAMENERGY 4
 
 ON=999 //Apply props
-IF (<eval <SRC.ACCOUNT.PLEVEL>><4)
+IF (<eval <SRC.ACCOUNT.PLEVEL>> < 4)
 	SRC.SYSMESSAGE="You are not privileged enough to do that."
 	RETURN 1
 ENDIF

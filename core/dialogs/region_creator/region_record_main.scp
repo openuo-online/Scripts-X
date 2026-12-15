@@ -2,11 +2,9 @@
 // SphereServer by: SphereServer development team and Menasoft.
 // www.sphereServer.net
 //***********************************************************************************
-// Save in UTF8 encoding
-//***********************************************************************************
 // Multilanguage Region Creator
 // Created by Reflex. https://forum.spherecommunity.net/sshare.php?srt=1&uid=686
-// � 11/2024 Reworked for a multilingual system  Golfin
+// © 11/2024 Reworked for a multilingual system  Golfin
 //***********************************************************************************
 VERSION=X1
 
@@ -14,21 +12,21 @@ VERSION=X1
 //If you want to force a language, juste put Local.Lang=XXX 
 If (!strcmp(<Account.Lang>,CSY))
    Local.Lang=<Account.Lang>
-Elif (!strcmp(<Account.Lang>,DEU))
+elseif (!strcmp(<Account.Lang>,DEU))
    Local.Lang=<Account.Lang>
-Elif (!strcmp(<Account.Lang>,ENG)) || (!strcmp(<Account.Lang>,ENU))
+elseif (!strcmp(<Account.Lang>,ENG)) || (!strcmp(<Account.Lang>,ENU))
    Local.Lang=ENG   
-Elif (!strcmp(<Account.Lang>,FRA)) || (!strcmp(<Account.Lang>,FRB)) || (!strcmp(<Account.Lang>,FRC))
+elseif (!strcmp(<Account.Lang>,FRA)) || (!strcmp(<Account.Lang>,FRB)) || (!strcmp(<Account.Lang>,FRC))
    Local.Lang=FRA  
-Elif (!strcmp(<Account.Lang>,ITA))
+elseif (!strcmp(<Account.Lang>,ITA))
    Local.Lang=<Account.Lang> 
-Elif (!strcmp(<Account.Lang>,SKY))
+elseif (!strcmp(<Account.Lang>,SKY))
    Local.Lang=<Account.Lang> 
-Elif (!strcmp(<Account.Lang>,TRK))
+elseif (!strcmp(<Account.Lang>,TRK))
    Local.Lang=<Account.Lang> 
-Elif (!strcmp(<Account.Lang>,ESP))
+elseif (!strcmp(<Account.Lang>,ESP))
    Local.Lang=<Account.Lang>
-Elif (!strcmp(<Account.Lang>,CHS)) || (!strcmp(<Account.Lang>,CHT))
+elseif (!strcmp(<Account.Lang>,CHS)) || (!strcmp(<Account.Lang>,CHT))
    Local.Lang=CHS
 Else //All other langage
    Local.Lang=ENG 

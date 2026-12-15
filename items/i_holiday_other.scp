@@ -7,7 +7,7 @@ SUBSECTION=Spring
 DESCRIPTION=Enchanted Wheelbarrow (empty)
 DUPELIST=0a0e7
 ON=@Create
-   local.t=60*60*24*7*10 	//1 week
+   local.t=60*60*24*7*10     //1 week
    TAG.NextHarvest=<eval <SERV.TIME>+<dlocal.t>>
    TIMER=3600
 ON=@ClientTooltip
@@ -20,7 +20,7 @@ ON=@Timer
       DISPID=<eval <DISPIDDEC>+2>
       UPDATEX
       return 1
-   ELIF !(<ATTR> & attr_decay)
+   elseif !(<ATTR> & attr_decay)
       TIMER=3600
       return 1
    ENDIF
@@ -36,7 +36,7 @@ ON=@DClick
       ENDIF
       NEW.BOUNCE
       DISPID=<eval <DISPIDDEC>-2>
-      local.t=60*60*24*7*10 	//1 week
+      local.t=60*60*24*7*10     //1 week
       TAG.NextHarvest=<eval <SERV.TIME>+<dlocal.t>>
       TIMER=3600
       UPDATEX
@@ -190,7 +190,7 @@ ON=@Create
 NAME=enchanted picnic basket
 DUPEITEM=0a0db
 
-[ITEMDEF m_picnic_blanket_e]
+[MULTIDEF m_picnic_blanket_e]
 ID=0a0cd
 NAME=Blanket
 TYPE=t_multi
@@ -204,7 +204,7 @@ COMPONENT=0a0cc,1,0
 COMPONENT=0a0ce,1,1
 COMPONENT=0a0cf,0,1
 
-[ITEMDEF m_picnic_blanket_s]
+[MULTIDEF m_picnic_blanket_s]
 ID=0a0d3
 NAME=Blanket
 TYPE=t_multi
